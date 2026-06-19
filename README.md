@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # O2H DevOps Assessment
 
 ## Candidate
@@ -26,3 +27,6 @@ Things to Check:
 - Environment variables
 - Application logs
 - Network connectivity
+=======
+# o2h-devops-assessment
+>>>>>>> 1c8f3fc3ecc7d8d8ed2fed39ce6c0db6c5a3103f
